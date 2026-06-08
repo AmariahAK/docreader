@@ -1,0 +1,27 @@
+[
+  {
+    "id": "doc_1",
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 30 days of purchase. Refunds are processed within 5 business days after approval. Digital-only subscriptions are non-refundable after 7 days of activation."
+  },
+  {
+    "id": "doc_2",
+    "title": "Account Security",
+    "content": "Users must enable two-factor authentication to access admin features. Password resets invalidate all active sessions. Security reviews are performed quarterly."
+  },
+  {
+    "id": "doc_3",
+    "title": "API Rate Limits",
+    "content": "Public API requests are limited to 100 requests per minute per API key. Burst traffic above the limit returns HTTP 429. Enterprise plans can request higher limits through support."
+  },
+  {
+    "id": "doc_4",
+    "title": "Data Retention",
+    "content": "Audit logs are retained for 1 year. Deleted user accounts are hard-deleted after 30 days unless legal hold is applied. Backups are retained for 35 days."
+  },
+  {
+    "id": "doc_5",
+    "title": "Billing Plans",
+    "content": "The Starter plan includes 3 team members. The Pro plan includes 20 team members and priority email support. The Enterprise plan includes unlimited team members and a dedicated account manager."
+  }
+]
