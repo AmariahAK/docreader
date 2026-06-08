@@ -146,4 +146,3 @@ tests/
 - **Operational hardening.** Authentication, rate limiting, response caching, structured
   logging and metrics, and request tracing for observability.
 ```
-# docreader
